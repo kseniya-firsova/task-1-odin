@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моё портфолио</title>
+</head>
+<body>
+<h1>Портфолио веб-разработчика</h1>
+    
+    <h2>Обо мне</h2>
+    <p>Привет! Меня зовут Ксения, и я начинающий веб-разработчик.</p>
+    <p><img src="Polish_20240307_133433021.jpg" height="200"></p>
+    <h2>Образование</h2>
+    <table>
+        <tr>
+            <th>Год</th>
+            <th>Учебное заведение</th>
+            <th>Специальность</th>
+        </tr>
+        <tr>
+            <td>2018</td>
+            <td>Кировский педагогический колледж</td>
+            <td>Учитель начальных классов</td>
+        </tr>
+        <tr>
+            <td>2024</td>
+            <td>Вятский государственный университет</td>
+            <td>Логопед</td>
+        </tr>
+        <tr>
+            <td>2025</td>
+            <td>Курсы веб-разработки</td>
+            <td>Web-программист</td>
+        </tr>
+    </table>
+    
+    <h2>Мои навыки</h2>
+    <ul>
+        <li>HTML5</li>
+        <li>Основы CSS</li>
+        <li>Работа с хостингом</li>
+        <li>Создание форм</li>
+    </ul>
+    
+    <h2>Уровень владения</h2>
+    <ol>
+        <li>HTML - начальный</li>
+        <li>CSS - начальный</li>
+        <li>JavaScript - планирую изучать</li>
+    </ol>
+    
+    <h2>Мои проекты</h2>
+        <h3>Сайт-визитка</h3>
+        <p>Мой первый сайт, созданный на курсах</p>
+        <a href="https://kseniya-firsova.github.io/practika-1/" target="_blank">Посмотреть проект</a>
+        
+        <h3>Будущие проекты</h3>
+        <p>В процессе обучения создам новые интересные проекты</p>
+html
+<h2>Форма обратной связи</h2>
+
+<form action="#" method="post">
+    <label for="feedback-name">Ваше имя:</label><br>
+    <input type="text" id="feedback-name" name="name" placeholder="Введите ваше имя" required><br><br>
+
+    <label for="feedback-email">Ваш email:</label><br>
+    <input type="email" id="feedback-email" name="email" placeholder="example@mail.com" required><br><br>
+
+    <label for="feedback-subject">Тема сообщения:</label><br>
+    <select id="feedback-subject" name="subject" required>
+        <option value="job">Предложение о работе</option>
+        <option value="question">Вопрос</option>
+        <option value="other">Другое</option>
+    </select><br><br>
+
+    <label for="feedback-message">Сообщение:</label><br>
+    <textarea id="feedback-message" name="message" placeholder="Напишите ваше сообщение..." rows="4" cols="50" required></textarea><br><br>
+
+    <input type="checkbox" id="feedback-subscribe" name="subscribe" value="yes">
+    <label for="feedback-subscribe">Хочу получать новости о новых проектах</label><br><br>
+
+    <label>Срочность:</label><br>
+    <input type="radio" id="urgency-normal" name="urgency" value="normal" required>
+    <label for="urgency-normal">Не срочно</label>
+    <input type="radio" id="urgency-urgent" name="urgency" value="urgent">
+    <label for="urgency-urgent">Срочно</label><br><br>
+
+    <input type="submit" value="Отправить сообщение">
+    <input type="reset" value="Очистить форму">
+</form>
+</body>
+</html>
